@@ -81,7 +81,7 @@ Ecommerce-Sales-Analysis-SQL/
 ![Product Ranking](Screenshots/12_product_ranking.png)
 
 ### Subquery Output
-![Subquery](Screenshots/13_subquery_analysis.png)
+![Subquery Analysis](Screenshots/13_subquery_analysis.png)
 
 
 ## 🛠️ Tools Used
