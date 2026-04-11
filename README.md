@@ -66,22 +66,22 @@ Ecommerce-Sales-Analysis-SQL/
 ## 📸 Output Screenshots
 
 ### Total Sales
-![Total Sales](screenshots/08_total_sales.png)
+![Total Sales](Screenshots/08_total_sales.png)
 
 ### Product Sales
-![Product Sales](screenshots/09_product_sales.png)
+![Product Sales](Screenshots/09_product_sales.png)
 
 ### Customer Spending
-![Customer Spending](screenshots/10_customer_spending.png)
+![Customer Spending](Screenshots/10_customer_spending.png)
 
 ### Monthly Sales
-![Monthly Sales](screenshots/11_monthly_sales.png)
+![Monthly Sales](Screenshots/11_monthly_sales.png)
 
 ### Product Ranking
-![Product Ranking](screenshots/12_product_ranking.png)
+![Product Ranking](Screenshots/12_product_ranking.png)
 
 ### Subquery Output
-![Subquery](screenshots/13_subquery_analysis.png)
+![Subquery](Screenshots/13_subquery_analysis.png)
 
 
 ## 🛠️ Tools Used
