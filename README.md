@@ -84,6 +84,15 @@ Ecommerce-Sales-Analysis-SQL/
 ![Subquery Analysis](Screenshots/13_subquery_analysis.png)
 
 
+## 📈 Key Insights
+
+- Total sales reflect the overall performance of the platform  
+- A few top-selling products contribute significantly to total sales  
+- Customer spending patterns vary, with some customers contributing more than others  
+- Monthly sales trends highlight fluctuations in demand over time  
+- Product ranking helps identify the best-performing products for better decision-making 
+
+
 ## 🛠️ Tools Used
 - SQL (MySQL / Oracle)
 
