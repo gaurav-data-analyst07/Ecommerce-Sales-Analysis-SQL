@@ -44,7 +44,7 @@ The project includes the following tables:
 
 
 ## 📂 Project Structure
-
+```
 Ecommerce-Sales-Analysis-SQL/
 │
 ├── schema.sql
@@ -53,7 +53,7 @@ Ecommerce-Sales-Analysis-SQL/
 ├── queries.sql
 ├── screenshots/  
 └── README.md
-
+```
 
 ## 🚀 How to Run
 
